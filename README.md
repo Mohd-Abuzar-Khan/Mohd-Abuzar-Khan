@@ -14,8 +14,8 @@
  
 | Project | What it does | Built with |
 |---|---|---|
-| **AI Resume Builder** | 9-service resume platform with job matching | Spring Boot, Eureka, Gemini |
-| **AI Essay Evaluation** | Served 50+ users and cut review time by about 60%; I led 4 engineers | React, Gemini |
+| [**AI Resume Builder**](https://github.com/Mohd-Abuzar-Khan/AI-Resume-Builder-Frontend) | 9-service resume platform with job matching | Spring Boot, Eureka, Gemini |
+| [**AI Essay Evaluation**](https://github.com/Mohd-Abuzar-Khan/Oasis-ai) | Served 50+ users and cut review time by about 60%; I led 4 engineers | React, Gemini |
 | **Room Finder** | Discovers and recommends nearby rentals | Multi-agent AI, RAG |
 | **AI Learning Management System** | Generates courses, answers questions, assesses trainees | Multi-agent AI |
  
