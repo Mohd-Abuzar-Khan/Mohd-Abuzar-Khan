@@ -1,24 +1,28 @@
-<h2 align="center">Mohd Abuzar Khan</h2>
+<div align="center">
+  <img height="250" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW0xcmtnMGc0OGVlcXk3eGQxOXh0anE4cjIxdTBicG90M2FmMjA1eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/DaQG0YiUzDk6enxbvj/giphy.gif" alt="cute cat" />
+</div>
+ 
+<h2 align="center">Hi, I’m Abuzar Khan </h2>
 <p align="center">
-  <b>Software Engineer at Capgemini, Bangalore, India</b><br/>
+  <b>Software Engineer at Capgemini, Bangalore 🇮🇳</b><br/>
   I build Java backends and use AI to make them more useful.
 </p>
-
+ 
 ---
-
+ 
 ### Featured Projects
-
+ 
 | Project | What it does | Built with |
 |---|---|---|
 | **AI Resume Builder** | 9-service resume platform with job matching | Spring Boot, Eureka, Gemini |
 | **AI Essay Evaluation** | Served 50+ users and cut review time by about 60%; I led 4 engineers | React, Gemini |
 | **Room Finder** | Discovers and recommends nearby rentals | Multi-agent AI, RAG |
 | **AI Learning Management System** | Generates courses, answers questions, assesses trainees | Multi-agent AI |
-
+ 
 ---
-
-### Tech Stack
-
+ 
+### 🧠 Tech Stack
+ 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="java" title="java" />
   <img width="12" />
@@ -58,33 +62,40 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="35" alt="postman" title="postman" />
 </div>
-
+ 
 **AI:** Gemini API · RAG · LangChain · Multi-agent orchestration · n8n<br/>
 **Architecture & messaging:** Microservices · API Gateway · Feign · Kafka
-
+ 
 ---
-
+ 
 ### Certifications
-
+ 
 Azure Fundamentals (AZ-900) · Claude Developer · GH-600 · Salesforce Administrator · JLPT N5
-
+ 
 ---
-
+ 
 ### GitHub Stats
-
+ 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Mohd-Abuzar-Khan&show_icons=true&theme=default" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Mohd-Abuzar-Khan&show_icons=true&theme=dracula" alt="GitHub stats" />
 </p>
-
+ 
 ---
-
-### Contact
-
+ 
+### Connect With Me
+ 
 <div align="center">
-  <a href="https://www.linkedin.com/in/your-link/">
+  <a href="https://www.linkedin.com/in/z4ry/">
     <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=0077B5&style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="mailto:mohd.abuzar.khan@gmail.com">
+  <a href="mailto:abbuzar982@gmail.com">
     <img src="https://img.shields.io/static/v1?label=&message=Gmail&logo=gmail&logoColor=white&color=D14836&style=for-the-badge" alt="Gmail" />
   </a>
 </div>
+ 
+---
+ 
+### 🐍 Contribution Snake
+ 
+<img src="https://raw.githubusercontent.com/Mohd-Abuzar-Khan/Mohd-Abuzar-Khan/output/snake.svg" alt="snake animation" />
+ 
